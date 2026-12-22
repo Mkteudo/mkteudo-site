@@ -599,6 +599,39 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
     ]
   }
   </script>
+<style>
+/* ── Correções de legibilidade (21/12/2026) ──────────────────────────
+   1. Texto de corpo dentro de seções escuras usava o cinza de fundo
+      claro (#6b6b6b), dando 3,85:1 sobre preto — abaixo do mínimo
+      legível de 4,5:1. Agora fica em branco a 82%, que dá 14:1.
+   2. overflow-wrap:anywhere quebrava palavra no meio no celular.
+      break-word só quebra quando a palavra realmente não cabe.      */
+.svc-dark .cm-prose p,.svc-dark .svc-lede,.svc-dark p,.svc-dark li,
+.svc-dark .svc-prova__l,.svc-dark .section__desc{color:rgba(255,255,255,.82)}
+.svc-dark .cm-prose strong,.svc-dark strong,.svc-dark b{color:#fff}
+.svc-dark a{color:#d9b6ff}
+.svc-dark .svc-prova__n{color:#fff}
+.hero__title,.svc-hero__title,.section__title,.cm-card h3,.svc-step h3,
+.svc-cta h2,.faq__q,.cm-faq__q,.card__title,.sumbox,.content h1,.content h2,
+.content h3,.content h4{overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none}
+</style>
+<style>
+/* ── peças visuais do case ── */
+.cr-tela{border-radius:14px;overflow:hidden;border:1px solid rgba(13,0,16,.12);
+  box-shadow:0 22px 55px -24px rgba(13,0,16,.45);background:#fff}
+.cr-tela__bar{display:flex;align-items:center;gap:6px;padding:.55rem .8rem;
+  background:#efeef0;border-bottom:1px solid rgba(13,0,16,.07)}
+.cr-tela__d{width:9px;height:9px;border-radius:50%;background:#cfcbd4;flex:0 0 auto}
+.cr-tela__u{margin-left:.5rem;font-size:.7rem;color:#6b6472;background:#fff;
+  border-radius:100px;padding:.18rem .7rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-tela img{display:block;width:100%;height:auto}
+.cr-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;margin-top:2rem}
+@media(min-width:880px){.cr-grid--2{grid-template-columns:1fr 1fr}}
+.cr-leg{font-size:.88rem;line-height:1.6;color:#55505c;margin:.8rem 0 0;max-width:52ch}
+.cr-fig{margin:2.2rem 0 0}
+.cr-fig svg{display:block;width:100%;height:auto}
+.svc-dark .cr-leg{color:rgba(255,255,255,.72)}
+</style>
 </head>
 <body>
 <a href="#conteudo" class="pular">Pular para o conteúdo</a>
@@ -663,7 +696,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <section class="section">
+  
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__eyebrow">O que está no ar</div>
+      <h2 class="section__title">A operação, em tela</h2>
+      <div class="cm-prose">
+        <p class="svc-lede">Três superfícies diferentes, três públicos diferentes, o mesmo sistema por trás.</p>
+      </div>
+      <div class="cr-grid">
+        <div>
+          <figure class="cr-tela">
+            <div class="cr-tela__bar"><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__u">ribercred.com.br</span></div>
+            <img src="/imagens/case-ribercred/riber-site.jpg" alt="Página inicial do site da Riber, com simulador de empréstimo em destaque" loading="lazy" decoding="async" width="1200" height="566">
+          </figure>
+          <p class="cr-leg">O site institucional. O simulador fica acima da dobra porque é o que a pessoa veio fazer — e é ele que gera o lead que vai ser qualificado no CRM.</p>
+        </div>
+        <div>
+          <figure class="cr-tela">
+            <div class="cr-tela__bar"><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__u">ribercred.com.br/produtos/emprestimo-conta-de-luz</span></div>
+            <img src="/imagens/case-ribercred/riber-produto.jpg" alt="Página de produto do empréstimo na conta de luz, com explicação e chamada para contratar" loading="lazy" decoding="async" width="1200" height="566">
+          </figure>
+          <p class="cr-leg">A página de produto reescrita para SEO. É esta, sozinha, que ocupa hoje as primeiras posições de dezenas de variações de "empréstimo na conta de luz".</p>
+        </div>
+      </div>
+      <div class="cr-grid" style="margin-top:2.4rem">
+        <div>
+          <figure class="cr-tela">
+            <div class="cr-tela__bar"><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__d"></span><span class="cr-tela__u">blog.ribercred.com.br</span></div>
+            <img src="/imagens/case-ribercred/riber-blog.jpg" alt="Página inicial do blog da Riber, com seções de aposentadoria, crédito pessoal, educação financeira e segurança digital" loading="lazy" decoding="async" width="1200" height="566">
+          </figure>
+          <p class="cr-leg">O blog, criado do zero: arquitetura, categorias e artigos. As editorias não são de produto — são das dúvidas de quem está do outro lado: aposentadoria e INSS, educação financeira, segurança digital. Num público que é alvo preferencial de golpe, "segurança digital" é tema de aquisição, não de responsabilidade social.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="section">
     <div class="container">
       <div class="svc-row reveal">
         <div class="svc-row__h">
@@ -703,6 +772,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p><strong>3. Deixar o algoritmo reaprender.</strong> A partir daí a otimização persegue o perfil que converte de verdade. O custo por lead costuma subir — e esse é o sinal de que está certo, porque o custo por venda cai.</p>
         <p><strong>4. Fechar com rastreamento do que acontece fora do site.</strong> Boa parte dessa venda termina no WhatsApp ou no balcão da loja. Sem devolver esse desfecho, o ciclo quebra no último metro e a plataforma volta a aprender errado.</p>
 
+        
+      <figure class="cr-fig">
+        <svg viewBox="0 0 880 300" role="img" aria-labelledby="ct">
+          <title id="ct">Ciclo de otimização por lead qualificado: o anúncio gera lead, o CRM julga se o lead presta, esse julgamento volta para a plataforma e o algoritmo reaprende</title>
+          <defs>
+            <marker id="sa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+              <path d="M0 0L10 5L0 10z" fill="#d9b6ff"/>
+            </marker>
+          </defs>
+          <g font-family="'DM Sans',sans-serif">
+            <g>
+              <rect x="8" y="70" width="190" height="86" rx="14" fill="none" stroke="rgba(255,255,255,.28)"/>
+              <text x="103" y="104" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Anúncio</text>
+              <text x="103" y="128" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="13">Meta e Google Ads</text>
+            </g>
+            <line x1="206" y1="113" x2="248" y2="113" stroke="#d9b6ff" stroke-width="2" marker-end="url(#sa)"/>
+            <g>
+              <rect x="256" y="70" width="190" height="86" rx="14" fill="none" stroke="rgba(255,255,255,.28)"/>
+              <text x="351" y="104" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Lead chega</text>
+              <text x="351" y="128" text-anchor="middle" fill="rgba(255,255,255,.65)" font-size="13">formulário ou WhatsApp</text>
+            </g>
+            <line x1="454" y1="113" x2="496" y2="113" stroke="#d9b6ff" stroke-width="2" marker-end="url(#sa)"/>
+            <g>
+              <rect x="504" y="70" width="190" height="86" rx="14" fill="#9428e4" fill-opacity=".18" stroke="#c98bff"/>
+              <text x="599" y="98" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">CRM julga</text>
+              <text x="599" y="120" text-anchor="middle" fill="rgba(255,255,255,.78)" font-size="12.5">margem, perfil</text>
+              <text x="599" y="137" text-anchor="middle" fill="rgba(255,255,255,.78)" font-size="12.5">e intenção reais</text>
+            </g>
+            <line x1="702" y1="113" x2="744" y2="113" stroke="#d9b6ff" stroke-width="2" marker-end="url(#sa)"/>
+            <g>
+              <rect x="752" y="70" width="120" height="86" rx="14" fill="none" stroke="rgba(255,255,255,.28)"/>
+              <text x="812" y="104" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">CAPI e</text>
+              <text x="812" y="126" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">conversões</text>
+            </g>
+            <path d="M812 162 L812 232 Q812 248 796 248 L119 248 Q103 248 103 232 L103 166"
+                  fill="none" stroke="#ff00ff" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#sa)"/>
+            <text x="457" y="276" text-anchor="middle" fill="#ff8cff" font-size="14" font-weight="700">o algoritmo reaprende — e passa a procurar quem o consultor aprovaria</text>
+            <text x="440" y="36" text-anchor="middle" fill="rgba(255,255,255,.55)" font-size="13">
+              Sem a volta pontilhada, a plataforma só aprende &quot;quem preenche formulário&quot;.
+            </text>
+          </g>
+        </svg>
+        <figcaption class="cr-leg" style="max-width:none">O ciclo inteiro. A linha pontilhada é a parte que quase ninguém implementa — e é ela que muda o que o algoritmo persegue.</figcaption>
+      </figure>
+
         <h3 style="color:#fff">O que sustenta tudo isso</h3>
         <p><strong>Painéis que o gestor abre sozinho.</strong> Relatório mensal cruzando anúncios, conteúdo e busca orgânica, mais dashboards para quem precisa olhar no meio do mês sem depender de ninguém.</p>
         <p><strong>Integração com os sistemas da casa.</strong> A Riber opera com ferramentas próprias de gestão, atendimento e comunicação interna. Marketing que ignora esses sistemas produz material que não chega a quem precisa dele — e perde justamente o dado que fecha o ciclo acima.</p>
@@ -725,12 +839,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>A verba de mídia continua. A diferença é que agora ela soma em cima de uma base que não desliga.</p>
         </div>
       </div>
+      
+      <figure class="cr-fig">
+        <svg viewBox="0 0 760 290" role="img" aria-labelledby="gt">
+          <title id="gt">Visitas de busca orgânica por mês em ribercred.com.br, de maio a novembro de 2026: 80, 1, 1.955, 3.400, 11.269, 17.713 e 23.124</title>
+          <g font-family="'DM Sans',sans-serif">
+            <line x1="30" y1="250" x2="730" y2="250" stroke="rgba(13,0,16,.15)"/>
+            <rect x="46" y="247" width="74" height="3" rx="6" fill="#9428e4"/><text x="83" y="237" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">80</text><text x="83" y="272" text-anchor="middle" fill="#6b6472" font-size="13">mai</text><rect x="146" y="247" width="74" height="3" rx="6" fill="#9428e4"/><text x="183" y="237" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">1</text><text x="183" y="272" text-anchor="middle" fill="#6b6472" font-size="13">jun</text><rect x="246" y="232" width="74" height="18" rx="6" fill="#9428e4"/><text x="283" y="222" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">1.955</text><text x="283" y="272" text-anchor="middle" fill="#6b6472" font-size="13">jul</text><rect x="346" y="219" width="74" height="31" rx="6" fill="#9428e4"/><text x="383" y="209" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">3.400</text><text x="383" y="272" text-anchor="middle" fill="#6b6472" font-size="13">ago</text><rect x="446" y="148" width="74" height="102" rx="6" fill="#9428e4"/><text x="483" y="138" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">11.269</text><text x="483" y="272" text-anchor="middle" fill="#6b6472" font-size="13">set</text><rect x="546" y="89" width="74" height="161" rx="6" fill="#9428e4"/><text x="583" y="79" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">17.713</text><text x="583" y="272" text-anchor="middle" fill="#6b6472" font-size="13">out</text><rect x="646" y="40" width="74" height="210" rx="6" fill="#ff00ff"/><text x="683" y="30" text-anchor="middle" fill="#2c2335" font-size="14" font-weight="700">23.124</text><text x="683" y="272" text-anchor="middle" fill="#6b6472" font-size="13">nov</text>
+            <text x="30" y="22" fill="#6b6472" font-size="12.5">visitas de busca orgânica por mês · 2026</text>
+          </g>
+        </svg>
+        <figcaption class="cr-leg">Dados do Ubersuggest para ribercred.com.br, busca orgânica no Brasil. A curva sobe a partir de julho e não recua em nenhum mês seguinte.</figcaption>
+      </figure>
+
       <div class="svc-prova">
         <div class="svc-prova__i"><div class="svc-prova__n">23× → 0,5×</div><div class="svc-prova__l">quanto o tráfego pago era maior que o orgânico, antes e depois</div></div>
         <div class="svc-prova__i"><div class="svc-prova__n">80 → 23 mil</div><div class="svc-prova__l">visitas orgânicas por mês, de maio a novembro de 2026</div></div>
         <div class="svc-prova__i"><div class="svc-prova__n">2 → 47</div><div class="svc-prova__l">termos nas três primeiras posições do Google</div></div>
       </div>
-      <p class="svc-hero__l" style="margin-top:1.2rem;color:#6b7280">Dados do Ubersuggest para ribercred.com.br, busca orgânica, Brasil.</p>
+      <p style="margin-top:1.2rem;font-size:.82rem;color:#55505c">Dados do Ubersuggest para ribercred.com.br, busca orgânica, Brasil.</p>
     </div>
   </section>
 

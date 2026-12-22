@@ -555,6 +555,22 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
 @media(max-width:560px){.lp-tls,.lp-f2{grid-template-columns:1fr}.lp-stat{grid-template-columns:6.6rem 1fr}.lp-stat b{font-size:2.2rem}.lp-stats--3 .lp-stat{display:block}.lp-btn{width:100%;justify-content:center}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Preciso trocar o CRM que já uso?","acceptedAnswer":{"@type":"Answer","text":"Não necessariamente. Avaliamos o que você tem nas duas primeiras semanas. Só recomendamos troca quando o sistema atual impede a operação."}},{"@type":"Question","name":"A Mkteúdo substitui meu time de marketing?","acceptedAnswer":{"@type":"Answer","text":"Não. Dirigimos junto com quem já está na empresa, damos método e número para o trabalho aparecer."}},{"@type":"Question","name":"Serve para quem vende por revenda ou representante?","acceptedAnswer":{"@type":"Answer","text":"Sim. O método inclui uma regra de canal: quem recebe cada contato, em quanto tempo responde e como informa o resultado."}},{"@type":"Question","name":"Quanto tempo minha equipe precisa dedicar?","acceptedAnswer":{"@type":"Answer","text":"Depois da implantação, o gerente dedica até 1 hora por semana. A Mkteúdo prepara os números e conduz as entrevistas."}},{"@type":"Question","name":"Em quanto tempo vejo resultado?","acceptedAnswer":{"@type":"Answer","text":"O diagnóstico fica pronto em 4 semanas e os testes de canais novos começam a partir da semana 9. A venda depende do seu ciclo: quem leva 90 dias para fechar não verá venda em 30."}},{"@type":"Question","name":"Vocês fazem só o plano de marketing, sem mexer no CRM?","acceptedAnswer":{"@type":"Answer","text":"Sim. O plano de marketing é uma porta de entrada completa. O CRM entra depois, quando o volume de contatos pedir."}},{"@type":"Question","name":"Quanto custa?","acceptedAnswer":{"@type":"Answer","text":"Depende do tamanho da operação e do escopo. Primeiro entendemos o seu momento, depois apresentamos uma proposta."}}]}</script>
+<style>
+/* ── Correções de legibilidade (21/12/2026) ──────────────────────────
+   1. Texto de corpo dentro de seções escuras usava o cinza de fundo
+      claro (#6b6b6b), dando 3,85:1 sobre preto — abaixo do mínimo
+      legível de 4,5:1. Agora fica em branco a 82%, que dá 14:1.
+   2. overflow-wrap:anywhere quebrava palavra no meio no celular.
+      break-word só quebra quando a palavra realmente não cabe.      */
+.svc-dark .cm-prose p,.svc-dark .svc-lede,.svc-dark p,.svc-dark li,
+.svc-dark .svc-prova__l,.svc-dark .section__desc{color:rgba(255,255,255,.82)}
+.svc-dark .cm-prose strong,.svc-dark strong,.svc-dark b{color:#fff}
+.svc-dark a{color:#d9b6ff}
+.svc-dark .svc-prova__n{color:#fff}
+.hero__title,.svc-hero__title,.section__title,.cm-card h3,.svc-step h3,
+.svc-cta h2,.faq__q,.cm-faq__q,.card__title,.sumbox,.content h1,.content h2,
+.content h3,.content h4{overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none}
+</style>
 </head>
 <body>
 <a href="#conteudo" class="pular">Pular para o conteúdo</a>

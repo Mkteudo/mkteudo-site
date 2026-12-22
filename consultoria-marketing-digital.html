@@ -67,5 +67,21 @@
 @media(max-width:560px){.nav__logo,.navbar__logo-img{height:17px}.footer__logo-img{height:22px}}
 @media(max-width:380px){.nav__logo,.navbar__logo-img{height:15px}}
 </style>
+<style>
+/* ── Correções de legibilidade (21/12/2026) ──────────────────────────
+   1. Texto de corpo dentro de seções escuras usava o cinza de fundo
+      claro (#6b6b6b), dando 3,85:1 sobre preto — abaixo do mínimo
+      legível de 4,5:1. Agora fica em branco a 82%, que dá 14:1.
+   2. overflow-wrap:anywhere quebrava palavra no meio no celular.
+      break-word só quebra quando a palavra realmente não cabe.      */
+.svc-dark .cm-prose p,.svc-dark .svc-lede,.svc-dark p,.svc-dark li,
+.svc-dark .svc-prova__l,.svc-dark .section__desc{color:rgba(255,255,255,.82)}
+.svc-dark .cm-prose strong,.svc-dark strong,.svc-dark b{color:#fff}
+.svc-dark a{color:#d9b6ff}
+.svc-dark .svc-prova__n{color:#fff}
+.hero__title,.svc-hero__title,.section__title,.cm-card h3,.svc-step h3,
+.svc-cta h2,.faq__q,.cm-faq__q,.card__title,.sumbox,.content h1,.content h2,
+.content h3,.content h4{overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none}
+</style>
 </head><body><p>Esta página mudou de endereço. <a href="https://www.mkteudo.com.br/consultoria-de-marketing">Ir para a versão atual</a></p></body>
 </html>
