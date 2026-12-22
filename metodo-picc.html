@@ -591,9 +591,59 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
   h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
   .rd-award__title{font-size:1.3rem;line-height:1.25}
 }
+/* ── Contraste em fundo escuro, 2ª passada (22/12/2026) ─────────────
+   Varri as 80 páginas medindo o contraste real de cada texto claro
+   sobre fundo escuro. Quase tudo PASSAVA no WCAG e mesmo assim lia
+   mal: texto fino, cor apagada e tela de celular não combinam. O que
+   reprovava de fato ia a 3,57:1. Subi por função, não por página. */
+
+/* corpo de texto sobre escuro: era .50 a .74.
+   ATENCAO: .section__desc, .diff-card__text e .cr-leg existem nos DOIS
+   fundos — a mesma classe aparece em cartao claro e escuro. Por isso
+   essas tres so sobem dentro do ancestral escuro que as distingue
+   (.cta-section, .diff-card.dark, .svc-dark). Clarear a classe solta
+   pinta texto branco sobre fundo creme. */
+.dirm__sub,.dirm__picc-d,.case-highlight__text,
+.srv-dor__sub,.calc-hero__sub,.rd-hero__sub,.rd-award__text,
+.mkt-cookie__text,.footer__tagline,
+.cta-section .section__desc,
+.svc-dark .section__desc,
+.diff-card.dark .diff-card__text,
+.svc-dark .cr-leg{
+  color:rgba(255,255,255,.88)
+}
+/* legenda e rotulo em secao clara: precisam de cinza escuro, nao branco */
+.cr-leg{color:#55505c}
+.svc-prova__l{color:#55505c}
+.svc-dark .svc-prova__l{color:rgba(255,255,255,.82)}
+/* o negrito do destaque herdava a opacidade do parágrafo e não se
+   destacava de nada */
+.dirm__sub strong,.dirm__sub b,.case-highlight__text strong,
+.diff-card__text strong,.rd-award__text strong,.srv-dor__sub strong{
+  color:#fff
+}
+/* rótulos pequenos e caixa-alta: era .40 a .72 — claros demais para
+   sumir, escuros demais para ler */
+.dirm__fase,.dirm-card__f,.dirm__volta-t,.rd-stat__lbl,
+.case-highlight__metric-label,.award-item__event,.footer__award-note,
+.svc-hero__l{color:rgba(255,255,255,.78)}
+/* links e botão do aviso de cookies */
+.footer a,.mkt-cookie__btn{color:rgba(255,255,255,.88)}
+.footer a:hover{color:#fff}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}
+
+/* ── Magenta como TEXTO em fundo claro (22/12/2026) ──────────────────
+   #ff00ff sobre o creme #f4f3ee da pagina da 2,82:1. Reprova para
+   texto pequeno (precisa 4,5) e tambem para display (precisa 3,0).
+   Escurecido so onde o fundo e claro: em .lp-dark o magenta original
+   fica, porque la ele tem contraste de sobra. */
+.lp-eb--m{color:#c400c4}                                   /* 4,56:1 */
+.lp-stat b{color:#ec00ec}                                  /* 3,27:1 */
+.lp-hero h1 em,.lp-split h2 em,.lp-final h2 em{color:#ec00ec}
+.lp-dark h2 em{color:#ff00ff}        /* .lp-dark tem gradiente escuro: aqui o magenta tem contraste de sobra */
+.lp-form__capa em{color:#ec00ec}     /* esta fica sobre o creme */
 </style>
 </head>
 <body>

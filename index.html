@@ -559,6 +559,45 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
   h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
   .rd-award__title{font-size:1.3rem;line-height:1.25}
 }
+/* ── Contraste em fundo escuro, 2ª passada (22/12/2026) ─────────────
+   Varri as 80 páginas medindo o contraste real de cada texto claro
+   sobre fundo escuro. Quase tudo PASSAVA no WCAG e mesmo assim lia
+   mal: texto fino, cor apagada e tela de celular não combinam. O que
+   reprovava de fato ia a 3,57:1. Subi por função, não por página. */
+
+/* corpo de texto sobre escuro: era .50 a .74.
+   ATENCAO: .section__desc, .diff-card__text e .cr-leg existem nos DOIS
+   fundos — a mesma classe aparece em cartao claro e escuro. Por isso
+   essas tres so sobem dentro do ancestral escuro que as distingue
+   (.cta-section, .diff-card.dark, .svc-dark). Clarear a classe solta
+   pinta texto branco sobre fundo creme. */
+.dirm__sub,.dirm__picc-d,.case-highlight__text,
+.srv-dor__sub,.calc-hero__sub,.rd-hero__sub,.rd-award__text,
+.mkt-cookie__text,.footer__tagline,
+.cta-section .section__desc,
+.svc-dark .section__desc,
+.diff-card.dark .diff-card__text,
+.svc-dark .cr-leg{
+  color:rgba(255,255,255,.88)
+}
+/* legenda e rotulo em secao clara: precisam de cinza escuro, nao branco */
+.cr-leg{color:#55505c}
+.svc-prova__l{color:#55505c}
+.svc-dark .svc-prova__l{color:rgba(255,255,255,.82)}
+/* o negrito do destaque herdava a opacidade do parágrafo e não se
+   destacava de nada */
+.dirm__sub strong,.dirm__sub b,.case-highlight__text strong,
+.diff-card__text strong,.rd-award__text strong,.srv-dor__sub strong{
+  color:#fff
+}
+/* rótulos pequenos e caixa-alta: era .40 a .72 — claros demais para
+   sumir, escuros demais para ler */
+.dirm__fase,.dirm-card__f,.dirm__volta-t,.rd-stat__lbl,
+.case-highlight__metric-label,.award-item__event,.footer__award-note,
+.svc-hero__l{color:rgba(255,255,255,.78)}
+/* links e botão do aviso de cookies */
+.footer a,.mkt-cookie__btn{color:rgba(255,255,255,.88)}
+.footer a:hover{color:#fff}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}
