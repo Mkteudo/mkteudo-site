@@ -606,6 +606,13 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
     font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
 }
 .svc-hero__desc{color:rgba(255,255,255,.88)}
+/* a coluna lateral fixa e estreita: 48px nao cabe nela */
+.svc-row__h .section__title{font-size:clamp(1.45rem,2.3vw,2.4rem)}
+/* telas de 320px: h2 fora do padrao de secao ainda estourava */
+@media(max-width:360px){
+  h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
+  .rd-award__title{font-size:1.3rem;line-height:1.25}
+}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}

@@ -641,6 +641,13 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
     font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
 }
 .svc-hero__desc{color:rgba(255,255,255,.88)}
+/* a coluna lateral fixa e estreita: 48px nao cabe nela */
+.svc-row__h .section__title{font-size:clamp(1.45rem,2.3vw,2.4rem)}
+/* telas de 320px: h2 fora do padrao de secao ainda estourava */
+@media(max-width:360px){
+  h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
+  .rd-award__title{font-size:1.3rem;line-height:1.25}
+}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}
@@ -936,6 +943,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
   <!-- Footer -->
   <section class="section"><div class="container"><div class="svc-cta reveal"><h2>Quanto custaria terceirizar o seu marketing?</h2><p>Responda o mapeamento acima e devolvemos uma leitura do seu custo atual comparado a uma operação terceirizada.</p><a href="/#contato" class="btn">Falar com um especialista <span class="btn__arrow">→</span></a></div></div></section>
+  <section class="section section--alt">
+    <div class="container">
+      <div class="svc-row reveal">
+        <div class="svc-row__h">
+          <div class="section__eyebrow">Na prática</div>
+          <h2 class="section__title">Como isso parece depois de quatro anos</h2>
+        </div>
+        <div class="cm-prose">
+          <p>O Grupo Riber começou com uma consultoria pontual em 2022. Hoje a Mkteúdo responde pela operação de marketing completa do grupo — três marcas, aquisição, relacionamento, canal de parceiros, endomarketing e inteligência de dados — com estúdio de captação montado dentro da empresa.</p>
+          <p><a href="/case-ribercred" class="btn btn--outline">Ver o case do Grupo Riber <span class="btn__arrow">&rarr;</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   </main>
   <footer class="footer">
     <div class="footer__wrap">

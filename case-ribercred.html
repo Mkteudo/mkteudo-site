@@ -645,9 +645,38 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
     font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
 }
 .svc-hero__desc{color:rgba(255,255,255,.88)}
+/* a coluna lateral fixa e estreita: 48px nao cabe nela */
+.svc-row__h .section__title{font-size:clamp(1.45rem,2.3vw,2.4rem)}
+/* telas de 320px: h2 fora do padrao de secao ainda estourava */
+@media(max-width:360px){
+  h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
+  .rd-award__title{font-size:1.3rem;line-height:1.25}
+}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}
+
+/* ── Camadas novas do case (22/12/2026) ─────────────────────── */
+.cr-marca{display:flex;align-items:center;gap:.9rem;margin-bottom:1.3rem}
+.cr-marca img{height:34px;width:auto;display:block;filter:brightness(0) invert(1);opacity:.95}
+.cr-marca span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.cr-apl{display:block;margin:2.2rem 0 0}
+.cr-apl__logo{background:#0b0b0d;border-radius:16px;padding:2.4rem 1.6rem;text-align:center;margin-bottom:1.8rem}
+.cr-apl__logo img{width:100%;max-width:300px;height:auto;display:inline-block}
+.cr-apl__trofeu{background:#f2f2f0;border-radius:16px;overflow:hidden}
+.cr-apl__trofeu img{display:block;width:100%;height:auto}
+.cr-apl__trofeu img{max-height:460px;width:auto;margin:0 auto}
+.cr-anos{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:0}
+.cr-anos li{display:grid;grid-template-columns:1fr;gap:.3rem;padding:1.05rem 0;border-top:1px solid rgba(0,0,0,.1)}
+.cr-anos li:last-child{border-bottom:1px solid rgba(0,0,0,.1)}
+.svc-dark .cr-anos li{border-color:rgba(255,255,255,.16)}
+.cr-anos b{font-family:var(--font-display);font-size:1.05rem;font-weight:800;letter-spacing:-.01em;display:block}
+.cr-anos p{margin:0;font-size:.97rem;line-height:1.55}
+
+.cr-est{margin:2rem 0 0;background:#0f0a14;border-radius:18px;padding:1.4rem}
+.cr-est svg{display:block;width:100%;height:auto}
+.cr-dupla{margin-top:1.8rem}
+.cr-dupla .cr-apl__trofeu{margin-bottom:1.4rem}
 </style>
 </head>
 <body>
@@ -667,7 +696,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
 
   <div class="mobile-overlay" id="mobileMenu"><button class="mobile-overlay__close" onclick="toggleMenu()">✕</button><a href="/" onclick="toggleMenu()">Home</a><a href="/servicos" onclick="toggleMenu()">Serviços</a><a href="/#sobre" onclick="toggleMenu()">Sobre</a><a href="/metodo-picc" onclick="toggleMenu()">Método PICC</a><a href="/rd-station" onclick="toggleMenu()">RD Station</a><a href="/#cases" onclick="toggleMenu()">Cases</a><a href="/calculadora" onclick="toggleMenu()">Calculadora</a><a href="/blog" onclick="toggleMenu()">Blog</a><a href="/#contato" onclick="toggleMenu()">Fale conosco</a></div>
-    <main id="conteudo"><header class="svc-hero"><div class="svc-hero__in"><div class="svc-hero__eyebrow">Case · Grupo Riber</div><h1 class="svc-hero__title">Um departamento de marketing inteiro, operado de dentro</h1><p class="svc-hero__desc">Em 2022 a Mkteúdo entrou na Ribercred como consultoria pontual. Hoje responde pela operação de marketing completa do grupo — três marcas, aquisição, relacionamento, canal de parceiros, engajamento interno e inteligência de dados. Não é um projeto. É um departamento.</p><p class="svc-hero__l" style="margin-top:1.4rem">Operação desenhada e liderada por <a href="/felipe-piccoli" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Felipe Piccoli</a></p><div class="svc-hero__stats"><div><div class="svc-hero__n">3</div><div class="svc-hero__l">marcas do grupo sob a mesma operação</div></div><div><div class="svc-hero__n">4 anos</div><div class="svc-hero__l">de relação contínua, de consultor a responsável pela operação</div></div><div><div class="svc-hero__n">289×</div><div class="svc-hero__l">o crescimento do tráfego orgânico entre maio e novembro de 2026</div></div></div></div></header>
+    <main id="conteudo"><header class="svc-hero"><div class="svc-hero__in"><div class="cr-marca"><img src="/imagens/clientes/riber.png" alt="Riber" width="480" height="171" loading="eager"></div><div class="svc-hero__eyebrow">Case · Grupo Riber</div><h1 class="svc-hero__title">Um departamento de marketing inteiro, operado de dentro</h1><p class="svc-hero__desc">Em 2022 a Mkteúdo entrou na Ribercred como consultoria pontual. Hoje responde pela operação de marketing completa do grupo — três marcas, aquisição, relacionamento, canal de parceiros, engajamento interno e inteligência de dados. Não é um projeto. É um departamento.</p><p class="svc-hero__l" style="margin-top:1.4rem">Operação desenhada e liderada por <a href="/felipe-piccoli" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Felipe Piccoli</a></p><div class="svc-hero__stats"><div><div class="svc-hero__n">3</div><div class="svc-hero__l">marcas do grupo sob a mesma operação</div></div><div><div class="svc-hero__n">4 anos</div><div class="svc-hero__l">de relação contínua, de consultor a responsável pela operação</div></div><div><div class="svc-hero__n">289×</div><div class="svc-hero__l">o crescimento do tráfego orgânico entre maio e novembro de 2026</div></div></div></div></header>
 
   <section class="section">
     <div class="container">
@@ -695,7 +724,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="cm-grid">
         <div class="cm-card reveal" data-n="01">
           <h3>Aquisição</h3>
-          <p>Ser encontrado na hora em que a pessoa precisa de crédito. Páginas de produto reescritas para responder à dúvida real, blog próprio criado do zero, mídia paga gerida de perto e API de Conversões implantada junto à T.I. para que o que acontece fora do site volte a alimentar a otimização.</p>
+          <p>Ser encontrado na hora em que a pessoa precisa de crédito. Páginas de produto reescritas para responder à dúvida real, blog próprio criado do zero, mídia paga gerida de perto e API de Conversões implantada junto à T.I. para que o que acontece fora do site volte a alimentar a otimização. A captura e a distribuição desse lead rodam numa operação de inbound montada no RD Station: formulários, origem, segmentação, automação e passagem para o CRM.</p>
         </div>
         <div class="cm-card reveal" data-n="02">
           <h3>Relacionamento</h3>
@@ -706,8 +735,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>A rede de correspondentes tem necessidades próprias e não pode ser atendida com o material do consumidor final. Marca, plano de conteúdo e campanhas dedicadas, separados da comunicação de ponta.</p>
         </div>
         <div class="cm-card reveal" data-n="04">
-          <h3>Gente</h3>
-          <p>Consultor desmotivado não vende crédito consignado. Campanhas de incentivo, ranking entre lojas, vídeos com gente da casa, comunicação interna e os eventos do ano fazem parte do mesmo escopo — porque mexem no mesmo número.</p>
+          <h3>Gente, dentro e fora</h3>
+          <p>Consultor desmotivado não vende crédito consignado. O endomarketing do grupo é tratado como público, não como recado: fala com o time da Riber e com a rede de lojas Help!, cada uma com sua rotina e sua linguagem. Campanhas de incentivo, ranking entre lojas, vídeos com gente da casa, comunicação interna, convenção e confraternização fazem parte do mesmo escopo — porque mexem no mesmo número.</p>
         </div>
       </div>
     </div>
@@ -753,19 +782,113 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="svc-row reveal">
         <div class="svc-row__h">
+          <div class="section__eyebrow">Produção</div>
+          <h2 class="section__title">Um estúdio dentro da empresa</h2>
+        </div>
+        <div class="cm-prose">
+          <p class="svc-lede">A maior parte das empresas trata vídeo como evento: contrata uma produtora, grava um dia, some por seis meses. Numa operação que fala com três marcas, consumidor final, rede de parceiros e time interno, esse ritmo não fecha a conta.</p>
+          <p>Por isso a captação foi para dentro. Existe um estúdio montado na própria empresa — fundo, iluminação, câmera, áudio e teleprompter — e isso muda três coisas de uma vez. Primeiro, o custo por peça cai, porque a estrutura já está de pé. Segundo, o tempo entre decidir e publicar cai de semanas para o mesmo dia, o que importa num mercado em que uma instrução normativa nova vira pauta urgente. Terceiro, e o mais difícil de comprar de fora: quem aparece no vídeo é gente da casa, falando como fala no balcão.</p>
+          <p>Da gravação saem as peças das quatro camadas ao mesmo tempo: o vídeo que explica o produto para o consumidor, a orientação para a rede de parceiros, o comunicado interno e o conteúdo de redes. Uma manhã de estúdio abastece o mês.</p>
+          <figure class="cr-est" aria-labelledby="leg-est">
+            <svg viewBox="0 0 1200 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema do estúdio de captação montado dentro da empresa: fundo infinito, dois softboxes, câmera em tripé com monitor, teleprompter e a pessoa entrevistada">
+              <defs>
+                <linearGradient id="luz" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#ffd79a" stop-opacity=".30"/>
+                  <stop offset="1" stop-color="#ffd79a" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="luz2" x1="1" y1="0" x2="0" y2="0">
+                  <stop offset="0" stop-color="#c77dff" stop-opacity=".26"/>
+                  <stop offset="1" stop-color="#c77dff" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2a1b38"/><stop offset="1" stop-color="#140d1c"/>
+                </linearGradient>
+              </defs>
+              <rect x="330" y="40" width="470" height="300" rx="10" fill="url(#fundo)" stroke="rgba(255,255,255,.16)"/>
+              <text x="565" y="70" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" letter-spacing="1.6" fill="rgba(255,255,255,.45)">FUNDO INFINITO</text>
+              <path d="M120 150 L330 110 L330 300 L120 275 Z" fill="url(#luz)"/>
+              <path d="M1065 150 L800 110 L800 300 L1065 275 Z" fill="url(#luz2)"/>
+              <g stroke="rgba(255,255,255,.55)" stroke-width="2.4" fill="none">
+                <rect x="58" y="118" width="62" height="78" rx="6" fill="#ffd79a" fill-opacity=".16"/>
+                <path d="M89 196 L89 352 M52 362 L89 352 L126 362"/>
+                <rect x="1068" y="118" width="62" height="78" rx="6" fill="#c77dff" fill-opacity=".16"/>
+                <path d="M1099 196 L1099 352 M1062 362 L1099 352 L1136 362"/>
+              </g>
+              <text x="89" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" letter-spacing="1.1" fill="rgba(255,255,255,.52)">SOFTBOX</text>
+              <text x="1099" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" letter-spacing="1.1" fill="rgba(255,255,255,.52)">SOFTBOX</text>
+              <g fill="rgba(255,255,255,.80)">
+                <circle cx="565" cy="155" r="39"/>
+                <path d="M497 300 q0 -74 68 -74 q68 0 68 74 Z"/>
+              </g>
+              <rect x="520" y="300" width="90" height="46" rx="5" fill="rgba(255,255,255,.22)"/>
+              <text x="565" y="378" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" letter-spacing="1.1" fill="rgba(255,255,255,.62)">GENTE DA CASA</text>
+              <g stroke="rgba(255,255,255,.62)" stroke-width="2.6" fill="none">
+                <rect x="212" y="186" width="86" height="56" rx="7" fill="rgba(255,255,255,.08)"/>
+                <path d="M298 200 L330 186 L330 242 L298 228 Z" fill="rgba(255,255,255,.08)"/>
+                <path d="M255 242 L255 352 M220 362 L255 352 L290 362"/>
+                <rect x="186" y="252" width="66" height="42" rx="5" fill="rgba(199,125,255,.14)"/>
+              </g>
+              <text x="248" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" letter-spacing="1.1" fill="rgba(255,255,255,.52)">CÂMERA + MONITOR</text>
+              <g stroke="rgba(255,255,255,.52)" stroke-width="2.4" fill="none">
+                <rect x="846" y="196" width="96" height="62" rx="6" fill="rgba(255,255,255,.07)"/>
+                <path d="M894 258 L894 352 M861 362 L894 352 L927 362"/>
+                <path d="M864 216 H924 M864 228 H912 M864 240 H920" stroke-width="3" stroke-linecap="round" stroke="rgba(255,255,255,.34)"/>
+              </g>
+              <text x="894" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" letter-spacing="1.1" fill="rgba(255,255,255,.52)">TELEPROMPTER</text>
+              <line x1="60" y1="424" x2="1140" y2="424" stroke="rgba(255,255,255,.14)" stroke-width="1.5"/>
+              <text x="600" y="452" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="rgba(255,255,255,.58)">uma manhã de gravação abastece as quatro camadas do mês</text>
+            </svg>
+          </figure>
+          <p class="cr-leg" id="leg-est">O estúdio montado na empresa: a captação deixou de ser contratação e virou rotina.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="svc-row reveal">
+        <div class="svc-row__h">
           <div class="section__eyebrow">Programas</div>
           <h2 class="section__title">O que virou ativo, não campanha</h2>
         </div>
         <div class="cm-prose">
           <p>Campanha acaba quando o mês acaba. Programa fica. A diferença entre as duas coisas é o que sustenta uma operação de quatro anos.</p>
-          <h3>Aperte o Play</h3>
-          <p>Campanha de incentivo comercial com premiação em viagem, desenhada do regulamento à apuração. O desafio não é o prêmio — é construir um critério que o consultor entenda no primeiro dia, que seja justo entre lojas de portes diferentes e que ninguém consiga contestar na hora da entrega.</p>
+          <h3>Aperte o Play — três anos no ar</h3>
+          <p>Campanha de incentivo comercial com premiação em viagem, desenhada do regulamento à apuração. O desafio nunca foi o prêmio — é construir um critério que o consultor entenda no primeiro dia, que seja justo entre lojas de portes diferentes e que ninguém consiga contestar na hora da entrega. Uma campanha de incentivo que gera dúvida na apuração faz mais estrago do que campanha nenhuma.</p>
+          <p>Ela chegou em 2026 ao terceiro ano consecutivo. Campanha que se repete por três anos deixou de ser ação de vendas: virou parte de como a empresa contrata, reconhece e segura gente boa.</p>
+          <div class="cr-apl">
+            <div>
+              <ul class="cr-anos">
+                <li><b>2024</b><p>Primeiro ano. A premiação levou o time para experiências — entre elas o cruzeiro e a Festa do Peão de Barretos, apurados por trimestre, com vídeo de anúncio dos vencedores a cada ciclo.</p></li>
+                <li><b>2º ano</b><p>Cruzeiro internacional pelo Mediterrâneo. O salto de patamar do prêmio exigiu o mesmo salto no rigor do regulamento e na comunicação da apuração.</p></li>
+                <li><b>2027</b><p>Punta Cana. O ciclo seguinte já está desenhado e comunicado ao time — e é o que mantém a disputa viva durante o ano inteiro, não só no fechamento.</p></li>
+              </ul>
+            </div>
+            <div class="cr-apl__logo">
+              <img src="/imagens/case-ribercred/apl-logo-branco.png" alt="Logo da campanha Aperte o Play" width="900" height="254" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="cr-dupla">
+            <div>
+              <figure class="cr-apl__trofeu">
+                <img src="/imagens/case-ribercred/trofeu-aperte-o-play.jpg" alt="Troféu da campanha Aperte o Play 2026: logo em acrílico verde recortado a laser sobre silhueta preta, com base e plaqueta prateada personalizada" width="927" height="1000" loading="lazy" decoding="async">
+              </figure>
+            </div>
+            <div class="cm-prose">
+              <p>O reconhecimento também virou objeto. O troféu de 2026 foi projetado e especificado pela Mkteúdo até o arquivo de corte: logo em acrílico recortado a laser sobre silhueta preta, base com plaqueta prateada personalizada com a colocação, a categoria e o nome do vencedor — em versões para parceiro, consultor, supervisor e coordenador.</p>
+              <p>Parece detalhe. Não é. Quem ganha leva o troféu para a mesa, e é ele que mantém a campanha visível na loja durante o ano todo, sem custo de mídia nenhum.</p>
+            </div>
+          </div>
           <h3>Pódio Riber</h3>
           <p>Sistema de classificação por faixas que reconhece desempenho continuado em vez de pico de mês. Tem regra para quem entra sem histórico, para quem é promovido e para quem muda de loja — porque é nas exceções que um programa de reconhecimento perde credibilidade.</p>
           <h3>Educação financeira</h3>
           <p>Conteúdo que trata o público sênior como adulto: como se proteger de fraude, como organizar orçamento na aposentadoria, o que significa cada linha de um contrato. Inclui material próprio produzido para público infantil e peças em vídeo com linguagem de novela, formato que esse público assiste de verdade.</p>
           <h3>Conformidade como parte do conteúdo</h3>
           <p>Crédito consignado é mercado regulado e a regra muda. Quando o INSS publica instrução normativa nova, ela vira comunicação para o consumidor e orientação para a rede de parceiros — nos dois tons, na mesma semana.</p>
+          <h3>O DNA de vendas, a convenção e a festa</h3>
+          <p>Existe uma parte do trabalho que não cabe em relatório de mídia: organizar o DNA comercial da empresa. O que a Riber vende, para quem, com que argumento, em que ordem — e como isso é ensinado a quem entra. É esse acordo que faz a comunicação externa e o discurso do balcão dizerem a mesma coisa.</p>
+          <p>Ele se materializa duas vezes por ano nos encontros que a Mkteúdo conduz: a convenção anual com o time de vendas, onde o ano é aberto com meta, método e campanha na mesma mesa, e a festa de confraternização, que fecha o ciclo reconhecendo quem entregou. São os dois momentos em que a empresa inteira para e olha para o mesmo número.</p>
         </div>
       </div>
     </div>
@@ -875,6 +998,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="svc-prova__i"><div class="svc-prova__n">2 → 47</div><div class="svc-prova__l">termos nas três primeiras posições do Google</div></div>
       </div>
       <p style="margin-top:1.2rem;font-size:.82rem;color:#55505c">Dados do Ubersuggest para ribercred.com.br, busca orgânica, Brasil.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="svc-row reveal">
+        <div class="svc-row__h">
+          <div class="section__eyebrow">O que vem agora</div>
+          <h2 class="section__title">Automatizar a esteira sem tirar a pessoa do contato</h2>
+        </div>
+        <div class="cm-prose">
+          <p class="svc-lede">Crédito consignado é um mercado em que a conversa decide. O cliente tem medo de golpe, não entende o contrato e, em muitos casos, prefere falar com alguém a resolver sozinho na tela. Automatizar esse caminho tem um risco óbvio: ganhar velocidade e perder exatamente o que faz a venda acontecer.</p>
+          <p>A frente de IA em curso parte dessa restrição, não do entusiasmo. A pergunta não é "o que dá para automatizar", é "o que está tomando o tempo do consultor sem precisar dele". A resposta costuma ser a mesma: triagem de quem não tem margem, conferência de documento, consulta de status, resposta repetida fora do horário, preenchimento de campo que já existia em outro sistema.</p>
+          <p>É nesses passos que a IA entra, para encurtar a esteira de contratação e devolver tempo. O consultor chega na conversa já sabendo quem é a pessoa e o que ela pode contratar — e usa esse tempo no que a máquina não faz: explicar, acalmar e fechar. A régua é simples e vale para cada automação proposta: se o ganho de velocidade custar a confiança do cliente, a automação não entra.</p>
+          <h3>O plano de expansão</h3>
+          <p>A operação digital que existe hoje foi construída para uma estrutura. O próximo ciclo é dimensioná-la para uma estrutura maior: mais lojas, mais parceiros na rede e mais praças, sem que cada abertura exija recomeçar a comunicação do zero.</p>
+          <p>Isso significa transformar em sistema o que hoje é repertório — padrões de página, de campanha, de material de ponto de venda e de integração ao CRM que uma unidade nova herda pronta no primeiro dia. É o oposto de abrir e improvisar: a expansão passa a ser uma operação de replicar algo que já se sabe que funciona, com o rastreio ligado desde o começo.</p>
+        </div>
+      </div>
     </div>
   </section>
 

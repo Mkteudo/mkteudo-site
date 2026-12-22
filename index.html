@@ -552,6 +552,13 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
     font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
 }
 .svc-hero__desc{color:rgba(255,255,255,.88)}
+/* a coluna lateral fixa e estreita: 48px nao cabe nela */
+.svc-row__h .section__title{font-size:clamp(1.45rem,2.3vw,2.4rem)}
+/* telas de 320px: h2 fora do padrao de secao ainda estourava */
+@media(max-width:360px){
+  h2:not(.section__title):not(.svc-hero__title):not(.hero__title),
+  .rd-award__title{font-size:1.3rem;line-height:1.25}
+}
 .svc-hero__l{color:rgba(255,255,255,.72)}
 .svc-hero__l a{color:#fff}
 .svc-dark .section__desc{color:rgba(255,255,255,.84)}
@@ -787,6 +794,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="case-highlight__image-fallback" style="display:none;">Prêmio<br>Limitless<br>RD Station</div>
         </div>
       </div>
+      <div class="case2 reveal">
+        <div>
+          <div class="case2__eyebrow">Operação em curso · Grupo Riber</div>
+          <h3 class="case2__t">Um departamento de marketing inteiro, operado de dentro</h3>
+          <p class="case2__p">Quatro anos de relação contínua, de consultoria pontual a responsável pela operação de marketing completa do grupo: três marcas, aquisição, relacionamento, canal de parceiros, endomarketing e inteligência de dados.</p>
+          <a class="case2__l" href="/case-ribercred">Ver o case completo &rarr;</a>
+        </div>
+        <div class="case2__m">
+          <div><div class="case2__v">289&times;</div><div class="case2__k">Crescimento do tráfego orgânico</div></div>
+          <div><div class="case2__v">23.124</div><div class="case2__k">Visitas orgânicas por mês</div></div>
+          <div><div class="case2__v">3</div><div class="case2__k">Marcas sob a mesma operação</div></div>
+          <div><div class="case2__v">4 anos</div><div class="case2__k">De operação contínua</div></div>
+        </div>
+      </div>
+
       <div class="case2 reveal">
         <div>
           <div class="case2__eyebrow">Caso premiado · RD Station</div>
