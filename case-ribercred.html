@@ -632,6 +632,23 @@ section[id],header[id],div[id],h2[id],h3[id]{scroll-margin-top:92px}
 .cr-fig svg{display:block;width:100%;height:auto}
 .svc-dark .cr-leg{color:rgba(255,255,255,.72)}
 </style>
+<style>
+/* ── Correções de legibilidade 2 (22/12/2026) ────────────────────────
+   1. Titulo do hero: a fonte minima (2.1rem) era maior do que a coluna
+      do celular comporta. "departamento" mede 383px a 33,6px e a coluna
+      em 390px tem 326px — entao a palavra quebrava no meio em QUALQUER
+      largura de celular. Agora a fonte acompanha a viewport.
+   2. Texto de apoio sobre fundo escuro estava em branco a 62% e 50%,
+      fino demais para leitura em tela de celular. Subiu para 88% e 72%. */
+@media (max-width:640px){
+  .svc-hero__title,.hero__title,.lp-hero__in h1,.lp-hero h1{
+    font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
+}
+.svc-hero__desc{color:rgba(255,255,255,.88)}
+.svc-hero__l{color:rgba(255,255,255,.72)}
+.svc-hero__l a{color:#fff}
+.svc-dark .section__desc{color:rgba(255,255,255,.84)}
+</style>
 </head>
 <body>
 <a href="#conteudo" class="pular">Pular para o conteúdo</a>
@@ -650,7 +667,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
 
   <div class="mobile-overlay" id="mobileMenu"><button class="mobile-overlay__close" onclick="toggleMenu()">✕</button><a href="/" onclick="toggleMenu()">Home</a><a href="/servicos" onclick="toggleMenu()">Serviços</a><a href="/#sobre" onclick="toggleMenu()">Sobre</a><a href="/metodo-picc" onclick="toggleMenu()">Método PICC</a><a href="/rd-station" onclick="toggleMenu()">RD Station</a><a href="/#cases" onclick="toggleMenu()">Cases</a><a href="/calculadora" onclick="toggleMenu()">Calculadora</a><a href="/blog" onclick="toggleMenu()">Blog</a><a href="/#contato" onclick="toggleMenu()">Fale conosco</a></div>
-    <main id="conteudo"><header class="svc-hero"><div class="svc-hero__in"><div class="svc-hero__eyebrow">Case · Grupo Riber</div><h1 class="svc-hero__title">Um departamento de marketing inteiro, construído de fora e operado por dentro</h1><p class="svc-hero__desc">Em 2022 a Mkteúdo entrou na Ribercred como consultoria pontual. Hoje responde pela operação de marketing completa do grupo — três marcas, aquisição, relacionamento, canal de parceiros, engajamento interno e inteligência de dados. Não é um projeto. É um departamento.</p><p class="svc-hero__l" style="margin-top:1.4rem">Operação desenhada e liderada por <a href="/felipe-piccoli" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Felipe Piccoli</a></p><div class="svc-hero__stats"><div><div class="svc-hero__n">3</div><div class="svc-hero__l">marcas do grupo sob a mesma operação</div></div><div><div class="svc-hero__n">4 anos</div><div class="svc-hero__l">de relação contínua, de consultor a responsável pela operação</div></div><div><div class="svc-hero__n">289×</div><div class="svc-hero__l">o crescimento do tráfego orgânico entre maio e novembro de 2026</div></div></div></div></header>
+    <main id="conteudo"><header class="svc-hero"><div class="svc-hero__in"><div class="svc-hero__eyebrow">Case · Grupo Riber</div><h1 class="svc-hero__title">Um departamento de marketing inteiro, operado de dentro</h1><p class="svc-hero__desc">Em 2022 a Mkteúdo entrou na Ribercred como consultoria pontual. Hoje responde pela operação de marketing completa do grupo — três marcas, aquisição, relacionamento, canal de parceiros, engajamento interno e inteligência de dados. Não é um projeto. É um departamento.</p><p class="svc-hero__l" style="margin-top:1.4rem">Operação desenhada e liderada por <a href="/felipe-piccoli" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Felipe Piccoli</a></p><div class="svc-hero__stats"><div><div class="svc-hero__n">3</div><div class="svc-hero__l">marcas do grupo sob a mesma operação</div></div><div><div class="svc-hero__n">4 anos</div><div class="svc-hero__l">de relação contínua, de consultor a responsável pela operação</div></div><div><div class="svc-hero__n">289×</div><div class="svc-hero__l">o crescimento do tráfego orgânico entre maio e novembro de 2026</div></div></div></div></header>
 
   <section class="section">
     <div class="container">

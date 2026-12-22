@@ -83,5 +83,22 @@
 .svc-cta h2,.faq__q,.cm-faq__q,.card__title,.sumbox,.content h1,.content h2,
 .content h3,.content h4{overflow-wrap:break-word;word-break:normal;hyphens:none;-webkit-hyphens:none}
 </style>
+<style>
+/* ── Correções de legibilidade 2 (22/12/2026) ────────────────────────
+   1. Titulo do hero: a fonte minima (2.1rem) era maior do que a coluna
+      do celular comporta. "departamento" mede 383px a 33,6px e a coluna
+      em 390px tem 326px — entao a palavra quebrava no meio em QUALQUER
+      largura de celular. Agora a fonte acompanha a viewport.
+   2. Texto de apoio sobre fundo escuro estava em branco a 62% e 50%,
+      fino demais para leitura em tela de celular. Subiu para 88% e 72%. */
+@media (max-width:640px){
+  .svc-hero__title,.hero__title,.lp-hero__in h1,.lp-hero h1{
+    font-size:clamp(1.3rem,6.5vw,2.1rem);line-height:1.12;max-width:none}
+}
+.svc-hero__desc{color:rgba(255,255,255,.88)}
+.svc-hero__l{color:rgba(255,255,255,.72)}
+.svc-hero__l a{color:#fff}
+.svc-dark .section__desc{color:rgba(255,255,255,.84)}
+</style>
 </head><body><p>Esta página mudou de endereço. <a href="https://www.mkteudo.com.br/consultoria-de-marketing">Ir para a versão atual</a></p></body>
 </html>
